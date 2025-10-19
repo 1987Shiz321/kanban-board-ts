@@ -13,6 +13,7 @@ import {
 
 import { Button } from "@/components/ui/button";
 import { MoreHorizontal } from "lucide-react";
+import { JSX } from "react";
 
 type MenuItem = {
     icon: JSX.Element;
