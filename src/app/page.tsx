@@ -4,6 +4,7 @@ import { useTheme } from "next-themes";
 
 import NavBar from "@/components/nav-bar/nav-bar";
 import ProjectsArea from "@/components/projects-area/projects-area";
+import RightSideBar from "@/components/right-side-bar/right-side-bar";
 
 export default function Home() {
   const { theme } = useTheme();  
@@ -14,6 +15,7 @@ export default function Home() {
       <NavBar />
       <div className="grid grid-cols-[3fr_1fr] px-6 mt-8 gap-4">
         <ProjectsArea />
+        <RightSideBar />
       </div>
     </div>
   );
